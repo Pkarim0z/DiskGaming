@@ -8,7 +8,7 @@ DiskGaming is a web project designed to help customers discover PC games, explor
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 DiskGaming aims to provide a simple, modern, and responsive platform for showcasing:
 
@@ -20,7 +20,7 @@ DiskGaming aims to provide a simple, modern, and responsive platform for showcas
 
 The website is designed with a gaming-inspired interface, supporting French and English, as well as USD and CDF currencies.
 
-## ✨ Features
+## Features
 
 ### Game Catalogue
 - Browse PC games.
@@ -47,7 +47,7 @@ The website is designed with a gaming-inspired interface, supporting French and 
 - WhatsApp contact integration.
 - Dark gaming-inspired interface.
 
-## 🛠️ Technologies
+## Technologies
 
 The project uses the following technologies:
 
@@ -56,7 +56,7 @@ The project uses the following technologies:
 - **Tailwind CSS** — Styling and responsive design.
 - **Supabase** — Planned database and backend integration.
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Requirements
 
@@ -125,7 +125,7 @@ npm run build
 
 ---
 
-## 🔐 Security
+## Security
 
 Before deploying the project to production, the following points must be addressed:
 
@@ -139,7 +139,7 @@ Before deploying the project to production, the following points must be address
 
 **Note:** The current starter package does not include verified administrator authentication or database-connected management functionality. Do not expose administrative functionality or accept uploads until the required protections are implemented and tested.
 
-## 💾 Backup Strategy
+## Backup Strategy
 
 Before production:
 
@@ -149,7 +149,7 @@ Before production:
 - Use provider-managed backups or point-in-time recovery when available.
 - Test restoration procedures regularly.
 
-## 🔎 SEO and Performance
+## SEO and Performance
 
 The project includes initial SEO and launch-readiness improvements:
 
@@ -167,7 +167,7 @@ Before launch:
 - Optimize images and monitor Core Web Vitals.
 - Test mobile performance and accessibility.
 
-## 📋 Launch Checklist
+## Launch Checklist
 
 - [ ] Configure a real domain and HTTPS.
 - [ ] Test WhatsApp links on desktop and mobile.
@@ -180,7 +180,7 @@ Before launch:
 - [ ] Test mobile responsiveness and accessibility.
 - [ ] Prepare deployment rollback procedures.
 
-## ⚠️ Current Limitations
+## Current Limitations
 
 The current version is still a development starter package.
 
@@ -195,7 +195,7 @@ The following functionality is not yet connected or verified:
 
 The catalogue currently uses sample or static data.
 
-## 🗺️ Development Roadmap
+## Development Roadmap
 
 - [x] Phase 1 — Initial website structure and design.
 - [x] Phase 2 — Database and administration groundwork.
@@ -209,7 +209,7 @@ The catalogue currently uses sample or static data.
 
 *Phase completion indicates implementation groundwork, not necessarily verified production functionality.*
 
-## 📄 License
+## License
 
 No license has been specified yet. All rights are reserved unless a license is added to this repository.
 
